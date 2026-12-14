@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Vedas Cure - Pure Herbal Products",
+  title: "Verdant Roots - Pure Herbal Products",
   description: "Shop authentic Ayurvedic and herbal products. 100% natural, certified, and trusted.",
 };
 
